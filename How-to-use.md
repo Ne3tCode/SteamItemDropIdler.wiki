@@ -1,6 +1,6 @@
 EN
-1. Download and extract the release to some folder from here if you have not already:  
-   https://github.com/Ne3tCode/SteamItemDropIdler/releases
+
+1. Download and extract the release to some folder from here if you have not already: https://github.com/Ne3tCode/SteamItemDropIdler/releases
 2. Make sure Steam is not running. SteamItemDropIdler may not work properly without this step
 3. If you have Steam installed, rename your Steam folder to something else. For example, if your Steam installation is in "C:\Program Files (x86)\Steam", rename it to "C:\Program Files (x86)\Steam123". SteamItemDropIdler may not work properly without this step
 4. If you don't have Mobile Authenticator enabled on your account - skip this step. If you don't have Steam Desktop Authenticator - skip this step also. Find the file in your SDA folder, in maFiles subdirectory, named {UserID}.maFile (where userID is your Steam Account User ID, which begins with 7656...). Open it and copy shared_secret parameter from it without brackets (i.e. AvKmZ7l0KtkWsS11EnkLfR3jhE8=). Create a file in your SIDI root folder named username.secret (if you want an example - just look into test.secret file from released version), where username is your username which you use to login to Steam. Put previously extracted string there and save the file.
