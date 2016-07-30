@@ -10,3 +10,16 @@ EN
 8. Keep SteamItemDropIdler open and wait till you get items! To stop, press Ctrl+C and then Enter (or just close the window)
 
 Note: Do not worry if you get "BeginAuthSession callback failed (5)" when idling TF2, everything is working correctly.
+
+RU
+
+1. Скачайте и распакуйте программу в любую папку (если вы ещё этого не сделали) отсюда: https://github.com/Ne3tCode/SteamItemDropIdler/releases
+2. Убедитесь, что Steam не запущен. SteamItemDropIdler может работать неправильно или вовсе не работать, если пропустить этот шаг
+3. Если у вас установлен Steam, переименуйте папку, в которой он установлен. Например, если Steam у вас установлен в "C:\Program Files (x86)\Steam", переименуйте её в "C:\Program Files (x86)\Steam123". SteamItemDropIdler может работать неправильно или вовсе не работать, если пропустить этот шаг
+4. Если Мобильный Аутентификатор на вашем аккаунте отключен - пропустите этот шаг. Если у вас нет Steam Desktop Authenticator или подобной программы - также пропустите этот шаг. Найдите файл в вашей папке SDA, внутри подпапки maFiles , который называется {UserID}.maFile (здесь userID - это номер вашего Steam аккаунта, который начинается с 7656...). Откройте его и скопируйте оттуда параметр shared_secret без скобок (например, AvKmZ7l0KtkWsS11EnkLfR3jhE8=). Создайте файл в корне вашей папки SIDI и назовите его username.secret (в качестве примера можете посмотреть на файл test.secret из релиза), в данном случае username - это ваш логин, который вы используете для авторизации в Steam. Вставьте скопированную строку в этот файл и сохраните его.
+5. Запустите SteamItemDropIdler
+6. Введите ваши данные Steam, AppID игры которую хотите "идлить" и её Drop List Definition. Эти значения можно найти здесь: https://github.com/Ne3tCode/SteamItemDropIdler/wiki/Drop-List-Definitions . Если Мобильный Аутентификатор подключен к вашему аккаунту и вы пропустили 4 шаг - введите его в соответствующее поле. Если для игры требуется ввод Family Access PIN - введите его в соответствующее поле.
+7. Дождитесь надписи "Item drop idling is now in progress"
+8. Не закрывайте окно SteamItemDropIdler и просто ждите выпадения предметов! Для выхода нажмите Ctrl+C, а затем Enter (или просто закройте окно)
+
+Заметка: Не беспокойтесь о множестве сообщений "BeginAuthSession callback failed (5)" при "идлинге" TF2, всё работает так, как и должно.
