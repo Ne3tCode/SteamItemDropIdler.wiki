@@ -1,4 +1,5 @@
 To ease up process of using SIDI, you could create BAT-files for every account you idle games on. Just follow these easy steps:
+
 1. Create a file username - game.bat (where username is your login or nickname in Steam and game is a name of a game you want to idle) (actually the name of file could be anything - using your username is just simplifiyng the process of running it later)
 2. If you intend to run the file directly from SIDI root folder - edit this file and write something like that in it (separate values with space):
 `SteamItemDropIdler.exe username password AppID Definition`
