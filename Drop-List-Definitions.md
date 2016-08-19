@@ -1,7 +1,6 @@
 | Game                               | AppID  | Drop List Definition |
 | ---------------------------------- | ------ | -------------------- |
-| Armello                            | 290340 | 11                   |
-| Armello (alternate)                | 290340 | 13                   |
+| Armello                            | 290340 | 13                   |
 | Depth                              | 274940 | 214                  |
 | Immune                             | 348670 | 100                  |
 | Killing Floor 2                    | 232090 | 910000               |
